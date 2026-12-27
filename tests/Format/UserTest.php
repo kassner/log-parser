@@ -54,6 +54,8 @@ class UserTest extends \PHPUnit\Framework\TestCase
             ['abc.def'],
             ['abc.def-ghi'],
             ['abc-def@ghi.jkl'],
+            ['DOMAIN\\user_name'],
+            ['DOMAIN\\\\user_name'],
         ];
     }
 
